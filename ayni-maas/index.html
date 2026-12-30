@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aynı maaşı alan iki kişi | WalletMon</title>
+  <link rel="canonical" href="https://walletmon.app/ayni-maas/">
+  <link rel="alternate" hreflang="tr" href="https://walletmon.app/ayni-maas/">
+  <link rel="alternate" hreflang="en" href="https://walletmon.app/en/ayni-maas/">
+  <link rel="alternate" hreflang="x-default" href="https://walletmon.app/en/ayni-maas/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WalletMon">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://walletmon.app/ayni-maas/">
+  <meta property="og:title" content="Aynı maaşı alan iki kişi | WalletMon">
+  <meta property="og:description" content="Aynı yaş, aynı maaş: on yıl sonra ne değişiyor? Film ve hesaplama.">
+  <meta property="og:image" content="https://walletmon.app/assets/img/ayni-maas-kapak.jpg">
+  <meta name="description" content="Aynı yaş, aynı maaş: on yıl sonra ne değişiyor? Film ve hesaplama.">
+  <meta name="theme-color" content="#FBF6EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101A15" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try { if (new URLSearchParams(location.search).get("lang") === "en") location.replace("/en/ayni-maas/"); } catch (e) {}</script>
+</head>
+<body>
+  <a class="ask" href="/en/ayni-maas/" hreflang="en" lang="en" hidden>This page is also in English</a>
+  <script>if (!/^tr\b/i.test(navigator.language || "tr")) document.querySelector(".ask").hidden = false;</script>
+  <header class="site-header"><div class="wrap">
+    <a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="34" height="34"><span>WalletMon</span></a>
+    <nav class="nav" aria-label="Site"><a href="/ayni-maas/" aria-current=page><span>Aynı maaş</span></a><a href="/kakeibo/"><span>Kakeibo</span></a><a href="/biliyor-muydunuz/"><span>Biliyor muydunuz?</span></a></nav>
+    <div class="lang-switch" role="group" aria-label="Language"><a class="on" aria-current="true">TR</a><a href="/en/ayni-maas/" hreflang="en">EN</a></div>
+  </div></header>
+  <main>
+<section class="band dusk top"><div class="wrap duo wide">
+  <div><h1>Aynı maaşı alan iki kişi</h1>
+  <p>Kerem ile Can 29 yaşında, aynı gün işe başladılar. İkisinin de maaşı 85.000 lira. Farkı yaratan, paranın geldiği gün ne yaptıkları.</p>
+  <p class="small"><span>Kurgu bir hikâye; kişiler ve rakamlar örnektir, görüntüler yapay zekâ ile üretildi. Film Türkçe.</span></p></div>
+  <figure class="film"><video controls playsinline preload="none" poster="/assets/img/ayni-maas-kapak.jpg" width="720" height="1280"><source src="/assets/film/ayni-maas.mp4" type="video/mp4"></video><figcaption><span>1 dakika 2 saniye</span></figcaption></figure>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="versus"><div class="vh"><span></span><b>Kerem</b><b>Can</b></div>
+  <div class="vr"><span><span>Sabah</span></span><p><span>Kahve dükkânında 150 lira</span></p><p><span>Kahvesi evden, termosta</span></p></div><div class="vr"><span><span>Maaş günü</span></span><p><span>Sepete 9.800 lira</span></p><p><span>Önce 17.000 lira kenara</span></p></div><div class="vr"><span><span>Ayın 20'si</span></span><p><span>Kart limitte</span></p><p><span>Harcamasını yazıyor, bütçe yolunda</span></p></div><div class="vr"><span><span>3 yıl sonra</span></span><p><span>Eskisinin kredisi bitmeden yeni araba</span></p><p><span>Altı aylık acil durum fonu hazır</span></p></div><div class="vr"><span><span>10 yıl sonra</span></span><p><span>Hâlâ taksit ödüyor</span></p><p><span>Kendi evinin kapısını açıyor</span></p></div></div>
+  <div class="halves end"><img class="" src="/assets/img/kerem-39.jpg" width="1000" height="563" alt="Kerem on yıl sonra faturalara bakıyor" loading=lazy><img class="" src="/assets/img/can-39.jpg" width="1000" height="563" alt="Can on yıl sonra yeni evinde" loading=lazy></div>
+</div></section>
+<section class="band sage"><div class="wrap calc" id="hesap">
+  <div><h2>Senin rakamların ne diyor?</h2>
+  <label for="maas"><span>Aylık gelir</span> <output id="maas-o"></output></label><input id="maas" type="range" min="20000" max="300000" step="5000" value="85000">
+  <label for="oran"><span>Maaş günü kenara ayırdığın</span> <output id="oran-o"></output></label><input id="oran" type="range" min="1" max="50" step="1" value="20">
+  <label for="yil"><span>Kaç yıl</span> <output id="yil-o"></output></label><input id="yil" type="range" min="1" max="20" step="1" value="10"></div>
+  <div class="sum"><span><span>Ayda</span></span><b id="ay"></b><span><span>Sürenin sonunda</span></span><strong id="son"></strong>
+  <p class="small"><span>Yalnız kenara koyduğun para: faiz, getiri, zam ve enflasyon hesaba katılmadı. Yatırım tavsiyesi değildir.</span></p></div>
+</div></section>
+<section class="band get"><div class="wrap">
+  <div><h2>Bugün ne harcadıysan, yaz.</h2><p>İndirmek ücretsiz. Harcamanı yaz, ay sonunda elinde ne kalacağını gör.</p><div class="stores "><a class="btn main" href="https://apps.apple.com/app/id6824582880"><span>App Store'dan indir</span></a><span class="btn soon"><span>Google Play'de çok yakında</span></span></div></div>
+  <img class="" src="/assets/img/kavanoz.jpg" width="560" height="560" alt="WalletMon maskotu kavanoza para atıyor" loading=lazy>
+</div></section></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>© <span data-year>2026</span> WalletMon</span>
+    <nav aria-label="Footer">
+      <a href="https://www.instagram.com/walletmonapp/">Instagram</a>
+      <a href="/privacy/?lang=tr"><span>Gizlilik Politikası</span></a>
+      <a href="/terms/?lang=tr"><span>Kullanım Koşulları</span></a>
+      <a href="/support/?lang=tr"><span>Destek</span></a>
+      <a href="mailto:walletmonapp@yandex.com">walletmonapp@yandex.com</a>
+    </nav>
+  </div></footer>
+  <script>{
+    const $ = i => document.getElementById(i);
+    const draw = () => {
+      const tr = document.documentElement.dataset.lang === "tr", m = +$("maas").value, o = +$("oran").value, y = +$("yil").value;
+      const tl = n => "₺" + Math.round(n).toLocaleString(tr ? "tr-TR" : "en-US");
+      $("maas-o").textContent = tl(m);
+      $("oran-o").textContent = tr ? "%" + o : o + "%";
+      $("yil-o").textContent = tr ? y + " yıl" : y + (y === 1 ? " year" : " years");
+      $("ay").textContent = tl(m * o / 100);
+      $("son").textContent = tl(m * o / 100 * 12 * y);
+    };
+    for (const i of ["maas", "oran", "yil"]) $(i).addEventListener("input", draw);
+    new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
+    draw();
+  }</script>
+</body>
+</html>
