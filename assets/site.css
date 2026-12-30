@@ -35,7 +35,18 @@ h1, h2, h3, .btn, .brand { font-family: ui-rounded, "SF Pro Rounded", -apple-sys
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 12px 22px; border-radius: 16px; font-weight: 700; font-size: 17px; text-align: center; }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
 .btn.main { background: #1D3328; color: #FFFDF6; }
-.btn.soon { border: 2px solid currentColor; opacity: .82; }
+/* the store badges, black in both looks as people know them */
+.badge { display: inline-flex; align-items: center; gap: 11px; min-height: 58px; padding: 8px 20px 8px 15px; border-radius: 13px; background: #000; color: #fff; border: 1px solid rgba(255, 255, 255, .34); font-family: -apple-system, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: left; white-space: nowrap; }
+.badge:hover { text-decoration: none; background: #1c1c1c; }
+.badge .mark { flex: none; width: 29px; height: 29px; }
+.badge small { display: block; font-size: 12px; line-height: 1.2; font-weight: 500; }
+.badge b { display: block; font-size: 21px; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; }
+.badge.soon:hover { background: #000; }
+.badge.soon small { color: #FFD98A; font-weight: 600; }
+.ig { display: inline-grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 10px; background: radial-gradient(circle at 28% 105%, #FFD36B 0 12%, #FA7E1E 34%, #D62976 60%, #962FBF 84%, #4F5BD5 110%); }
+.ig svg { width: 78%; height: 78%; }
+.btn .ig { width: 28px; height: 28px; border-radius: 8px; margin-right: 10px; }
+.igline { display: inline-flex; align-items: center; gap: 7px; } .igline .ig { width: 20px; height: 20px; border-radius: 6px; }
 .btn.light { background: #F4DE9A; color: #1D3328; margin-top: 10px; }
 @media (prefers-color-scheme: dark) { .band:not(.get) .btn.main { background: #F4DE9A; color: #1D3328; } }
 
@@ -44,7 +55,7 @@ h1, h2, h3, .btn, .brand { font-family: ui-rounded, "SF Pro Rounded", -apple-sys
 .hero2 .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: 24px; min-height: min(680px, 84vh); }
 .hero2 p { font-size: clamp(18px, 2vw, 21px); max-width: 34ch; }
 .hero2 .mon { width: 100%; aspect-ratio: 720 / 860; object-fit: cover; object-position: 50% 54%; -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 66%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 66%, transparent 100%); }
-.hero2 .insta { display: inline-block; margin-top: 16px; padding-block: 10px; color: #0F2E2B; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.hero2 .insta { display: inline-flex; align-items: center; gap: 10px; margin-top: 14px; padding: 5px 0; min-height: 44px; color: #0F2E2B; font-weight: 700; font-size: 17px; }
 
 /* screens */
 .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin-block: 28px 20px; }
@@ -131,7 +142,8 @@ h1, h2, h3, .btn, .brand { font-family: ui-rounded, "SF Pro Rounded", -apple-sys
   .nav a { padding: 8px 9px; font-size: 15px; }
   .hero2 .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 34px; min-height: 0; }
   .hero2 .mon { max-height: 400px; aspect-ratio: auto; height: 400px; }
-  .stores .btn { width: 100%; }
+  .stores { gap: 10px; } .stores .badge { flex: 1 1 auto; min-width: max-content; justify-content: center; padding-inline: 8px; gap: 9px; }
+  .stores .badge .mark { width: 26px; height: 26px; } .stores .badge b { font-size: 19px; }
   .cards, .promises { grid-template-columns: minmax(0, 1fr); }
   .card { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 16px; align-items: center; } .card h3 { margin: 0; font-size: 18px; } .card img { border-radius: 18px; }
   .get .wrap { grid-template-columns: minmax(0, 1fr); } .get img { justify-self: center; width: 220px; }
